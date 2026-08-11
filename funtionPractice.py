@@ -1,3 +1,5 @@
+import utils.session
+import utils.transport
 def check_for_word():
     word="learning"
 
